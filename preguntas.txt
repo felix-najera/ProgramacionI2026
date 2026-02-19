@@ -1,0 +1,37 @@
+Resumen
+En el video llamado Git y GitHub Curso Práctico de Git y Github Desde Cero, se nos enseña las diferencias entre git y GitHub y para que son usados las distintas tecnologías, el video nos muestra las características, ventajas y conceptos de git, se nos menciona que es una herramienta muy útil, utilizada para el manejo de múltiples archivos dentro de un proyecto de programación, en el cual nos muestra la manipulación de los mismos, clonación, control de versiones y como editarlas a través de git en la consola de comandos.
+
+Los comandos básicos que son mostrados a lo largo del video son utilizados para que junto a la vinculación de nuestro repositorio de GitHub puedan ser guardados los cambio y las diferentes versiones del código, dando las opciones de trabajar en equipo con un grupo enorme de personas sin que cada una interfiera en lo que las demás personas hacen.
+
+El video también nos muestra como deben de ser ejecutados todos los comandos y en que momento a través de ejercicios prácticos y asi se facilite la manipulación de los archivos.
+
+Responder las siguientes preguntas:
+
+1. ¿Qué es GIT?
+Es un sistema de control distribuido en el cual multiples desarrolladores puedan trabajar en un proyecto diseñado para detectar los cambios producidos y guardarlos con la ventaja que cada desarrollador tiene una versión local.
+
+2. ¿Cuáles son los comandos más importantes y para que sirven?
+
+git init: Crea un repositorio nuevo en una carpeta 
+git add: Agrega archivos al área de tranajo y los deja listos para guardarlos en un commit.
+git commit: Guarda los cambios agregados como una versión del proyecto
+git status: Dice en que estado están tus archivos como los modificados, agregados
+git diff: Muestra las diferencias entre lo que se cambio y la última versión guardada
+git remote: Sirve para conectar un repositorio local con uno remoto 
+git push: Envía los commits al repositorio remoto
+git clone: Descarga una copia de un repositorio remoto a tu computadora
+
+3. ¿Cuál es la diferencia entre Git y Github?
+ git es una herramienta para controlar las versiones de nuestro código
+ git hub en una plataforma donde podremos crear repositorios git para compartirlos y trabajar en equipo
+
+4. Enumere los comandos para subir cambios a un repositorio.
+git status
+git add
+git commit -m
+git push
+
+5. ¿Qué es una branch?
+Nos da la opción de crear una copia del proyecto sin afectar a la rama principal sin afectarlo
+
+ 
